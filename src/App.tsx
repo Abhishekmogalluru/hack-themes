@@ -166,8 +166,11 @@ function App() {
         </div>
         <div className="venue-panel">
           <div className="venue-graphic">
-            <div className="venue-grid" />
-            <div className="pin">⌖</div>
+            <img
+              className="venue-photo"
+              src="https://raw.githubusercontent.com/Abhishekmogalluru/hack-themes/main/library%20photo.jpeg"
+              alt="Campus statue and library building"
+            />
             <span>CAMPUS COORDINATES / 12.86083°N, 79.73361°E</span>
           </div>
           <div className="venue-copy">
