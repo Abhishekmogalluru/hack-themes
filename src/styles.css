@@ -565,3 +565,25 @@ main > :not(.global-background):not(.event-countdown) { position:relative; z-ind
 @media (max-width: 900px) { .themes-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 650px) { .themes-grid { grid-template-columns: 1fr; } .theme-card { min-height: 215px; } .themes-note { align-items: flex-start; padding: 14px; } }
 @media (prefers-reduced-motion: reduce) { .theme-card { transition: none; } }
+
+
+/* Venue campus photo: emphasize the statue and library, cropping the far-right edge. */
+.venue-graphic { isolation: isolate; }
+.venue-graphic .venue-photo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 125%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: left center;
+  display: block;
+}
+.venue-graphic > span {
+  z-index: 2;
+  left: 12px;
+  right: 12px;
+  text-align: center;
+  text-shadow: 0 1px 5px rgba(0,0,0,.85);
+}
