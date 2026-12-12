@@ -1,15 +1,16 @@
-# hack-themes
+# HACKUTSAV '27 — Event Details
 
-## THEMES
+Event Details module for the HACKUTSAV '27 hackathon portal.
 
-| No. | Theme |
-|---:|---|
-| 01 | AgriTech |
-| 02 | GreenTech |
-| 03 | HealthTech |
-| 04 | EduTech |
-| 05 | Cyber Security |
-| 06 | FinTech |
-| 07 | GameTech |
-| 08 | Multi-Disciplinary |
-| 09 | Open Innovation |
+## Development
+
+This project uses React, TypeScript, and Vite.
+
+```bash
+npm install
+npm run dev
+```
+
+## Project status
+
+Initial responsive Event Details interface. Confirm official event duration, timetable, venue, and disclaimer with the organizers before publishing those details.
