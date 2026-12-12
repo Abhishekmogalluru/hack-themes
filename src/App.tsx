@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { GlobalBackground } from './GlobalEffects'
+import libraryPhoto from '../library photo.jpeg'
 
 type SectionId = 'overview' | 'themes' | 'prizes' | 'timeline' | 'venue' | 'guidelines'
 
@@ -168,7 +169,7 @@ function App() {
           <div className="venue-graphic">
             <img
               className="venue-photo"
-              src="https://raw.githubusercontent.com/Abhishekmogalluru/hack-themes/main/library%20photo.jpeg"
+              src={libraryPhoto}
               alt="Campus statue and library building"
             />
             <span>CAMPUS COORDINATES / 12.86083°N, 79.73361°E</span>
